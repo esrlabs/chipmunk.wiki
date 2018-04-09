@@ -99,4 +99,29 @@ All logs files will be saved into
 But you have possibility discover it also with logviewer:
 ![](https://github.com/esrlabs/logviewer/blob/master/doc/images/Screen%20Shot%202018-04-10%20at%2000.42.34.png)
 
+## Installation Web-Client of Logviewer
+In addition you can install web client of logviewer to have access to it via browser like: `http://100.100.100.100`. It's very comfortable with Raspberry Pi for example, because Raspberry has Wi-Fi and you can connect to it and open logviewer with tablet or smartphone and discover logs run-time.
+
+1. Go to web-client sources folder
+```
+cd ~/logviewer/app/client
+``` 
+2. Install environment (it's needed only for compilation of sources)
+```
+npm install
+```
+3. Compile web-client 
+```
+./node_modules/.bin/gulp
+```
+
+Now you have compiled web-client in:
+```
+~/logviewer/app/client/build
+```
+
+Based on which server you will use (apache or nginx) copy everything from this folder to destination folder.
+
+Web-client doesn't require any online sources or server stuff. It's only collection of static JS, CSS and HTML files. So everything what you need to configure on server - define start point - `index.html`
+
  
